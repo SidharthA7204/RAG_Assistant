@@ -1,0 +1,8 @@
+# RAG Assistant Backend
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+google-genai
+openai
+sentence-transformers

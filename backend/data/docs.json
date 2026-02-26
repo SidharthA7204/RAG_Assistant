@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "title": "Password Reset Policy",
+    "content": "Employees can reset their account password through the company portal by navigating to Settings and selecting Security. Password reset links remain valid for 15 minutes."
+  },
+  {
+    "id": "2",
+    "title": "VPN Access",
+    "content": "Employees working remotely must connect using SecureConnect VPN. VPN ensures encrypted communication with internal company systems."
+  },
+  {
+    "id": "3",
+    "title": "Email Support",
+    "content": "Corporate email issues such as login failure or synchronization problems should be reported through the IT Helpdesk portal."
+  },
+  {
+    "id": "4",
+    "title": "Laptop Troubleshooting",
+    "content": "Hardware issues including overheating, keyboard failure, or battery problems must be logged as an IT support ticket."
+  },
+  {
+    "id": "5",
+    "title": "Software Installation Policy",
+    "content": "Only approved software can be installed on company devices. Employees must request installations via the internal software request system."
+  },
+  {
+    "id": "6",
+    "title": "Leave Application Process",
+    "content": "Employees can apply for leave using the HR management portal. Managers must approve leave requests before confirmation."
+  }
+]
